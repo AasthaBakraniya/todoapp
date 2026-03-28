@@ -12,7 +12,7 @@
 
 <div class="container mt-5">
 
-    <h2 class="text-center mb-4">To-Do List</h2>
+    <h2 class="text-center mb-4">TO-DO LIST</h2>
 
     <!-- ADD TASK FORM -->
     <div class="card p-4 mb-4">
@@ -32,6 +32,7 @@
     </div>
 
     <!-- TASK TABLE -->
+     <h2 class="text-center">TASKS</h2>
     <div class="card p-3 mb-3">
         <table class="table table-bordered text-center">
             <thead class="table-dark">
